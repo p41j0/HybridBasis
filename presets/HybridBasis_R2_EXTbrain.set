@@ -1,0 +1,5 @@
+; HybridBasis v1.38 — preset uji R2: EXTERNAL BRAIN ON, Shadow OFF
+; Load di dialog input EA (tombol "Load"), input lain tidak diubah.
+InpUseExternalBrain=true
+InpShadowMode=false
+InpMySide=0

@@ -1,0 +1,19 @@
+# Compiled MQL5 binaries
+*.ex5
+*.ex4
+*.mqh.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Runtime bridge artifacts (tidak masuk repo)
+*.state
+HB_Shadow_*.csv
+HB_Bridge/
+*_seq.json
+
+# OS
+Thumbs.db
+.DS_Store
